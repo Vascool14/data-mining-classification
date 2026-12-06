@@ -200,7 +200,7 @@ Primele doua celule de cod (setup: imports, load, target, features, split) nu se
   1. data leakage e capcana principala;
   2. tree-based models bat modelele liniare si kNN pentru ca relatia e non-liniara;
   3. VTAT e factorul decisiv;
-  4. **recomandare de business**: daca ETA > 12 min, realoca alt driver sau ofera un discount;
+  4. **recomandare de business**: daca ETA > 15 min, realoca alt driver sau ofera un discount (peste 15 min anuleaza 100%; intre 12 si 15 min riscul e mic, ~9%);
   5. next steps: istoricul customer-ului, trafic, vreme, dynamic pricing.
 
 ### Intrebari posibile
